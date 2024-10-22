@@ -18,7 +18,7 @@ Welcome to the SDV (Software-Defined Vehicle) Training Program! This guide provi
 - [Agile Development Methodologies (Onboard)](./Agile-Onboard)
 - [Classic AUTOSAR](./Classic-AUTOSAR)
 - [Adaptive AUTOSAR](./Adaptive-AUTOSAR)
-- [Android Auto OS](./Android-Auto-OS)
+- [Android Automotive OS](./Android-Automotive-OS)
 - [Standards, Alliances, and Bodies for SDV](./Standards-Alliances)
 
 ### 2. Offboard
