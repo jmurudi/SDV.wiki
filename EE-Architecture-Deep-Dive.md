@@ -1,10 +1,14 @@
 # E/E Architecture Deep Dive
 
 ## Software Defined Vehicle (SDV) Fundamentals
-Dive into the fundamentals of SDV, examining how modern vehicles are becoming software-driven platforms. Understand the evolution from hardware-centric designs to software-driven architectures that enable agility and continuous updates.
+Explore the transition from hardware-centric designs to software-driven platforms in modern vehicles. Understand the importance of software-driven architectures that enable agility and continuous updates.
 
 ### Topics Covered:
-- **Evolution of Hardware Architectures:** Trace the transformation from distributed ECUs to centralized and zonal architectures.
-- **Distributed and Domain-Oriented Architectures:** Study traditional domain-based systems and their evolution.
-- **Central Zonal Architectures:** Learn how zonal architectures are reducing wiring complexity.
-- **Vehicle Architecture Trends:** Focus on the shift towards central computing and edge processing.
+- **Evolution of Hardware Architectures:** 
+  - Trace the transformation of automotive electronics from distributed ECUs to centralized and zonal architectures.
+- **Distributed and Domain-Oriented Architectures:** 
+  - Study how traditional vehicles split functionalities across domains (powertrain, chassis, body, infotainment) and how this is evolving into domain-consolidated architectures.
+- **Central Zonal Architectures:**
+  - Learn how zonal architectures reduce wiring complexity, increase modularity, and support the software-defined future.
+- **Vehicle Architecture Trends:**
+  - Focus on the transition to central computing, edge processing, and the shift towards fully autonomous, connected vehicles.
